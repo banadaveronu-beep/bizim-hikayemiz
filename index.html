@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sadece İkimiz</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="overlay" onclick="startExperience()">
+<h1>Sadece dokun.</h1>
+<p>Gerisi kalbinle olacak.</p>
+</div>
+
+<iframe id="music" src="https://www.youtube.com/embed/5YZNqZ_MIv8?loop=1&playlist=5YZNqZ_MIv8&controls=0" allow="autoplay"></iframe>
+
+<canvas id="stars"></canvas>
+
+<div id="lock">
+<h2>Bu hikâye herkese açılmaz.</h2>
+<input type="password" id="pass" placeholder="Şifre">
+<button onclick="unlock()">Devam Et</button>
+<p id="err"></p>
+</div>
+
+<div id="content" class="hidden">
+<section class="counter">
+<h3>💍 Nikâha Kalan</h3>
+<div id="nikah"></div>
+<p>Bir imza değil, bir ömür.</p>
+</section>
+
+<section class="counter">
+<h3>🤍 Düğüne Kalan</h3>
+<div id="dugun"></div>
+<p>Kalplerimizin en kalabalık günü.</p>
+</section>
+
+<section class="gallery">
+<figure><img src="photos/1.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/2.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/3.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/4.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/5.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/6.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/7.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/8.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/9.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+<figure><img src="photos/10.jpg"><figcaption>Bu an, zamanın durduğu yer.</figcaption></figure>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
